@@ -1,114 +1,93 @@
-# clp4ios
-Command Line Program for iOS is a command line program for iOS. It's not a shell but a collection of various commands using the greatest user interface of all time: the command-line interface.
- 
-[Command Line Program is available at App Store](https://itunes.apple.com/app/command-line-program/id1144342705?ls=1&mt=8).
+# CLP — Command Line Program
 
-A blog post about this: http://sami.salkosuo.net/command-line-program-for-ios.
+CLP brings a terminal-inspired command-line experience to iPhone, combining practical utilities, exploration, information, and interactive commands. New to terminals? Browse the available commands and use built-in help to get started. CLP is a playground for commands, not a full Unix shell or an SSH client.
 
-# Contributing
+## Features
 
-Contributors welcome!
+- A terminal-inspired interface with touch-friendly command discovery.
+- Utilities for text, dates, conversions, networking, and more.
+- Command history and built-in help with command-name prefix matching.
+- Pipelines to pass text between commands, plus command chaining.
+- Contextual action buttons for supported results.
+- Multiple terminal tabs.
+- Customizable terminal appearance and behavior, plus command-specific settings.
+- Offline tools such as unit conversion, password generation, and Roman numerals; commands that retrieve online information require network access.
 
-Do you have a comment/feedback/etc. or a wish for a command? See [CONTRIBUTING.md](./CONTRIBUTING.md) and open an issue or a pull request.
+## Commands
 
-# 3rd party
+Use `help` in the app to browse commands, or `help` followed by a command name for detailed instructions. Built-in terminal utilities are included below; their visibility in command listings can be changed in Settings.
 
-Without many [great open source libraries](./3RD_PARTY.md), Command Line Program would not exist.
-Thank You to them all!
+| Command | Description |
+|---|---|
+| `alias` | Create, inspect, and remove saved command aliases. |
+| `apod` | Explore NASA’s Astronomy Picture of the Day. |
+| `ascii` | Explore character tables and convert characters and codes. |
+| `banner` | Render text in large ASCII fonts. |
+| `cat` | Pass input text through to the output. |
+| `cert` | Inspect server TLS certificates and create self-signed certificates. |
+| `cidr` | Explore IPv4 address ranges and calculate subnets. |
+| `cipher` | Encode and decode text using classical ciphers. |
+| `clear` | Clear the current terminal output. |
+| `convert` | Convert measurements between units. |
+| `cowsay` | Display a message in a speech bubble above an ASCII cow. |
+| `curl` | Send HTTP requests and view their responses. |
+| `cut` | Extract selected fields from lines of text. |
+| `date` | Inspect dates, perform calendar calculations, and generate random dates. |
+| `dns` | Look up DNS records. |
+| `echo` | Print text to the terminal. |
+| `encode` | Encode and decode text using Base64, URL encoding, hexadecimal, and HTML entities. |
+| `grep` | Find lines containing a given text fragment. |
+| `hash` | Calculate and verify cryptographic hashes. |
+| `head` | Show the first lines of input text. |
+| `hello` | Display a greeting. |
+| `help` | Browse commands and read detailed usage guidance. |
+| `history` | View command history and recall a previous command. |
+| `httpheaders` | Inspect HTTP response status and headers. |
+| `location` | Explore your location, coordinate formats, and geographic utilities. |
+| `morse` | Encode, decode, play, and vibrate International Morse Code. |
+| `network` | View network configuration and public IP information. |
+| `password` | Generate secure random passwords locally. |
+| `ping` | Test host reachability using ICMP Echo requests. |
+| `proverbs` | Discover, search, and save offline proverbs. |
+| `quakes` | Explore and search a saved USGS earthquake archive. |
+| `quotes` | Discover, search, and save offline quotations. |
+| `roman` | Convert, calculate, and explore Roman numerals. |
+| `rss` | Read RSS and Atom feeds. |
+| `seq` | Generate a sequence of integers. |
+| `set` | View, assign, and remove command variables. |
+| `settings` | Open application settings. |
+| `sleep` | Pause command execution for a specified duration. |
+| `sort` | Sort lines of text. |
+| `speak` | Read text aloud using iOS text-to-speech. |
+| `sun` | Calculate sunrise, sunset, and twilight times offline. |
+| `system` | View device and system information. |
+| `tail` | Show the last lines of input text. |
+| `time` | View world clocks and convert times between time zones. |
+| `timestamp` | View, convert, and generate timestamps. |
+| `timezone` | Explore time zones, UTC offsets, and daylight saving transitions. |
+| `today` | Discover historical events, births, and deaths for today’s date. |
+| `uniq` | Filter or count adjacent repeated lines. |
+| `username` | Generate random usernames using character patterns. |
+| `uuid` | Generate a UUID. |
+| `vibrate` | Play haptic feedback patterns and text fingerprints. |
+| `wc` | Count newlines, words, and bytes in input text. |
+| `whois` | Look up domain registration information. |
+| `wttr` | Check weather conditions and forecasts. |
 
-# Commands
+## Free and Premium
 
-Following commands have been implemented:
+CLP is free to use and includes useful commands and tools without Premium. Optional Premium unlocks additional capabilities, selected settings, and contextual actions. Built-in help describes the Premium features available for each command.
 
-- **Premium**, Info about Premium features.
-- **apod**, Astronomy Picture of the Day by NASA.
-  - date &lt;yyyy-mm-dd>, Astronomy Picture of the given Day.
-  - random, Random Astronomy Picture of the Day.
-  - today, Astronomy Picture of the Day.
-- **ascii**, ASCII and extended ASCII, chars 0 - 255.
-  - chr &lt;str or chr>, ASCII code of character(s) or string.
-  - code &lt;dec or hex>, Character from the code(s).
-  - control, Control characters.
-  - ext, Extended ASCII characters.
-  - print, Printable characters.
-- **cls**, Clear console screen.
-- **cowsay**, Cow says.
-  - text &lt;text>, Text for cow to say.
-- **curl**, Get URL content (text/plain & application/json).
-  - get &lt;url> [LATLON || LL], GET request URL, LATLON or LL adds lat,lon params.
-- **help**, List of available commands.
-- **httpheaders**, Retrieve and list HTTP headers.
-  - url &lt;http.url.to.web.site>, Web site address.
-- **info**, Information about this program.
-  - 3rdparty, Show 3rd party lib info.
-- **location**, Current location.
-  - nearby &lt;query>, Find nearby &lt;query>.
-  - reverse, Current location address.
-- **menu**, Add/delete custom command to/from menu.
-  - add &lt;menu name> &lt;command>, Add new item to menu.
-  - del &lt;menu name>, Delete item from menu.
-- **network**, Device network info.
-- **proverb**, Collection of proverbs around the globe.
-  - cowsay, Random proverb by the cow.
-  - random, Random proverb.
-  - rev, Random proverb, but reversed.
-  - revsay [locale], Speak reversed proverb.
-  - say [locale], Speak proverb.
-- **pwd**, Generate random passwords.
-  - length &lt;length>, Password length.
-  - symbols &lt;length>, Password with symbols.
-- **quakes**, Show latest earthquakes.
-  - dist, Order by distance from here.
-  - mag, Order by magnitude.
-- **quote**, Collection of various quotes.
-  - cowsay, Random quote by the cow.
-  - random, Random quote.
-  - rev, Random quote, but reversed.
-  - revsay [locale], Speak reversed quote.
-  - say [locale], Speak quote.
-- **roman**, Roman numeral converter and calculator.
-  - ToInt &lt;Roman number>, Convert Roman number to integer.
-  - ToRoman &lt;Integer>, Convert integer to Roman number.
-  - add &lt;2+ Roman numbers>, Add Roman numbers
-  - div &lt;2 Roman numbers>, Divide two Roman numbers
-  - mul &lt;2+ Roman numbers>, Multiply Roman numbers
-  - sub &lt;2 Roman numbers>, Subtract two Roman numbers
-- **rss**, Read RSS feeds.
-  - all &lt;no param>, Read all Settings-page RSS feeds.
-  - feed &lt;url>, RSS feed URL.
-  - index &lt;index>, Read RSS feed of index.
-  - list &lt;no param>, List RSS feeds (set them in Settings-page).
-- **sun**, Sunrise/sunset time in current location.
-- **system**, Show various system info.
-  - battery, Show battery info.
-  - disk, Show disk info.
-  - hardware, Show hardware info.
-  - locale, Show locale info.
-  - screen, Show screen info.
-- **tweet**, Send and search tweets.
-  - apod, Tweet last shown APOD.
-  - msg &lt;any text>, Tweet any text.
-  - proverb, Tweet last shown proverb.
-  - quote, Tweet last shown quote.
-  - search &lt;any text>, Search tweets.
-- **uname**, Generate random usernames.
-  - format &lt;format>, Format: C=cons., V=vow., N=nr, +=space.
+## Support and feedback
 
-Note that some of the features require purchase of Premium features.
+Use [GitHub Issues](https://github.com/samisalkosuo/clp4ios/issues) for bug reports, feature requests, command suggestions, questions, and feedback. Please keep sensitive information, credentials, API keys, and personal data out of public issues.
 
-# Other stuff
+This repository provides product information, a command reference, and user support. It does not contain the application’s source code.
 
-Here in GitHub: https://github.com/samisalkosuo
+## App Store
 
-iOS:
-- [ttmsg](https://itunes.apple.com/us/app/ttmsg/id1225668824?ls=1&mt=8)
-- [Gravity One](https://itunes.apple.com/app/gravity-one/id820432275?ls=1&mt=8)
-- [Tycoon One](https://itunes.apple.com/app/tycoon-one/id982539073?ls=1&mt=8)
+**App Store link: https://apps.apple.com/us/app/command-line-program/id1144342705**
 
-And if you are into scifi, see stories from the Strangers' Universe:
-- [The Kaitian War](https://www.smashwords.com/books/view/409235?ref=samsal)
-- [Truths, Half-Truths and Lies](https://www.smashwords.com/books/view/110000?ref=samsal)
-- [Stories from the Strangers' Universe](https://www.smashwords.com/books/view/32121?ref=samsal)
+## Third-party notices
 
-Stories are available at Smashwords and other retailers including Apple iBooks.
-
+See [Third-party notices](3RD_PARTY.md) for software licenses and font attributions.
